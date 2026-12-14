@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#214e49">
+  <meta name="description" content="Личная заметка с автосохранением и вычислением квадрата числа. Работает без сети.">
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" href="./icon.png">
+  <link rel="apple-touch-icon" href="./icon.png">
+  <link rel="stylesheet" href="./style.css">
+  <title>Моя заметка</title>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <img src="./icon.png" alt="" width="42" height="42">
+      <h1>Моя заметка</h1>
+      <span id="network" role="status"></span>
+    </header>
+    <label for="note">Текст заметки</label>
+    <textarea id="note" rows="6" placeholder="Что нужно запомнить?"></textarea>
+    <p id="saved">Текст сохраняется в этом браузере</p>
+    <form>
+      <label for="number">Целое число</label>
+      <div class="row">
+        <input id="number" type="number" min="-46340" max="46340" step="1" value="7" required>
+        <button disabled>Вычислить квадрат (Wasm)</button>
+        <output for="number" id="result"></output>
+      </div>
+    </form>
+    <footer><span id="origin"></span><span id="version"></span></footer>
+  </main>
+</body>
+</html>
